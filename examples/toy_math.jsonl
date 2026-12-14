@@ -1,0 +1,14 @@
+{"id":"demo-train-0","split":"train","question":"Mia has 3 apples and buys 4 more. How many apples does she have?","answer":"Mia has 3 + 4 = 7 apples.\n#### 7"}
+{"id":"demo-train-1","split":"train","question":"There are 12 pencils shared equally by 3 children. How many does each get?","answer":"Each child gets 12 / 3 = 4 pencils.\n#### 4"}
+{"id":"demo-train-2","split":"train","question":"A notebook costs 5 dollars. What is the cost of 6 notebooks in dollars?","answer":"The cost is 5 * 6 = 30 dollars.\n#### 30"}
+{"id":"demo-train-3","split":"train","question":"A bus has 18 people. At a stop 7 leave and 2 board. How many remain?","answer":"After 7 leave there are 11 people. Then 2 board, giving 13.\n#### 13"}
+{"id":"demo-train-4","split":"train","question":"A tank holds 40 liters. It loses 15 liters. How many liters remain?","answer":"The remaining volume is 40 - 15 = 25 liters.\n#### 25"}
+{"id":"demo-train-5","split":"train","question":"A runner travels 8 kilometers each day for 4 days. What is the total distance?","answer":"The distance is 8 * 4 = 32 kilometers.\n#### 32"}
+{"id":"demo-train-6","split":"train","question":"Liam saves 9 dollars per week for 3 weeks and spends 10. How many dollars remain?","answer":"Liam saves 9 * 3 = 27 dollars. After spending 10 he has 17.\n#### 17"}
+{"id":"demo-train-7","split":"train","question":"Twenty cookies are packed into boxes of 5. How many boxes are filled?","answer":"There are 20 / 5 = 4 full boxes.\n#### 4"}
+{"id":"demo-train-8","split":"train","question":"A rope is 10 meters long. Half is cut off. How many meters remain?","answer":"Half of 10 is 5, so 5 meters remain.\n#### 5"}
+{"id":"demo-train-9","split":"train","question":"A ticket costs 12 dollars. You pay 50 dollars for 3 tickets. How much change do you get?","answer":"Three tickets cost 36 dollars. The change is 50 - 36 = 14 dollars.\n#### 14"}
+{"id":"demo-test-0","split":"test","question":"A shelf has 11 books and receives 8 more. How many books are on it now?","answer":"The shelf has 11 + 8 = 19 books.\n#### 19"}
+{"id":"demo-test-1","split":"test","question":"Seven bags each contain 4 marbles. How many marbles are there?","answer":"There are 7 * 4 = 28 marbles.\n#### 28"}
+{"id":"demo-test-2","split":"test","question":"Nora has 30 dollars and spends 18. How many dollars does she have left?","answer":"Nora has 30 - 18 = 12 dollars left.\n#### 12"}
+{"id":"demo-test-3","split":"test","question":"A bottle holds 1.5 liters. What is the total volume of 2 bottles in liters?","answer":"The volume is 1.5 * 2 = 3 liters.\n#### 3"}
